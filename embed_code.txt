@@ -1,0 +1,12 @@
+Video URL:
+https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/8eecde3f5f02af3d/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitantiwari0011.github.io/player/?list=https://raw.githubusercontent.com/nitantiwari0011/8eecde3f5f02af3d/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/JjpfKMTw/Toonworld4all-Dr-Stone-S03-E16-1080p-x265-10bit-Blu-Ray-Multi-Audio-ESub-thumbnail.jpg
+
+Subtitles:
+  - eng (Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/1203349253f46bf1_eng_0.ass
+  - eng (Dialogue): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/e197fa32dee269c3_eng_1.ass
